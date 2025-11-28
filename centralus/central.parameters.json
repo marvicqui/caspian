@@ -1,0 +1,30 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "location": {
+      "value": "westus2" 
+        },
+    "resourcePrefix": {
+      "value": "wus2-dev-caspian"
+    },
+    "vnetAddressPrefix": {
+      "value": "10.201.0.0/16"
+    },
+    "cycleCloudSubnetPrefix": {
+      "value": "10.201.1.0/24" 
+    },
+    "computeNodesSubnetPrefix": {
+      "value": "10.201.2.0/23" 
+    },
+    "netAppSubnetPrefix": {
+      "value": "10.201.4.0/24"
+    },
+    "mysqlAdminUsername": {
+      "value": "spokeAdmin"
+    },
+    "mysqlAdminPassword": {
+      "value": "YourStrongPassword123!"
+    }
+  }
+}
